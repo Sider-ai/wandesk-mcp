@@ -3,6 +3,8 @@
 [中文文档](./README.zh-CN.md) · [Web App](https://wandesk.ai) · [Glama Directory](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop) · [ModelScope MCP](https://www.modelscope.cn/mcp/servers/oncetalk/wandesk)
 
 [![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sider-ai-wandesk-mcp-1d2b603d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sider-ai-wandesk-mcp-1d2b603d)
+
 
 Official Model Context Protocol (MCP) server documentation and lightweight zero-dependency stdio-to-Streamable-HTTP bridge for **[Wandesk Cloud Desktop](https://wandesk.ai)**.
 
