@@ -2,7 +2,7 @@
 
 [中文文档](./README.zh-CN.md) · [Web App](https://wandesk.ai) · [Glama Directory](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop) · [ModelScope MCP](https://www.modelscope.cn/mcp/servers/oncetalk/wandesk)
 
-[![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badge.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
+[![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
 
 Official Model Context Protocol (MCP) server documentation and lightweight zero-dependency stdio-to-Streamable-HTTP bridge for **[Wandesk Cloud Desktop](https://wandesk.ai)**.
 
@@ -138,7 +138,7 @@ Wandesk Cloud Desktop is verified and listed on [Glama MCP Directory](https://gl
 - Browse all exposed MCP tools and inspect server metadata & quality score
 - Test the live remote endpoint online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
-[![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badge.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
+[![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
 
 ---
 

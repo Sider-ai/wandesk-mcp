@@ -2,7 +2,7 @@
 
 [English](./README.md) · [国内网页版](https://wandesk.cn) · [海外网页版](https://wandesk.ai) · [魔搭 MCP 广场](https://www.modelscope.cn/mcp/servers/oncetalk/wandesk) · [Glama 目录](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
 
-[![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badge.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
+[![Wandesk Cloud Desktop on Glama](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop/badges/score.svg)](https://glama.ai/mcp/connectors/ai.wandesk.chatgpt/wandesk-cloud-desktop)
 
 **[Wandesk 云桌面](https://wandesk.cn)** 官方 Model Context Protocol (MCP) 接入文档与零依赖轻量 `stdio → Streamable HTTP` 桥接工具。
 
