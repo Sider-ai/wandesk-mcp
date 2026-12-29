@@ -16,7 +16,7 @@ Most modern MCP clients connect directly to the hosted **Streamable HTTP** endpo
 
 | Region | Streamable HTTP Endpoint | Discovery Metadata |
 | --- | --- | --- |
-| **Global** | `https://chatgpt.wandesk.ai/mcp` | `https://chatgpt.wandesk.ai/.well-known/mcp-server-card.json` |
+| **Global** | `https://mcp.wandesk.ai/mcp` | `https://mcp.wandesk.ai/.well-known/mcp-server-card.json` |
 | **China** | `https://mcp.wandesk.cn/mcp` | `https://mcp.wandesk.cn/.well-known/mcp-server-card.json` |
 
 ---
@@ -26,7 +26,7 @@ Most modern MCP clients connect directly to the hosted **Streamable HTTP** endpo
 ### Claude Code
 
 ```bash
-claude mcp add --transport http wandesk https://chatgpt.wandesk.ai/mcp
+claude mcp add --transport http wandesk https://mcp.wandesk.ai/mcp
 ```
 
 ### Cursor / Windsurf / VS Code (`mcp.json`)
@@ -35,7 +35,7 @@ claude mcp add --transport http wandesk https://chatgpt.wandesk.ai/mcp
 {
   "mcpServers": {
     "wandesk": {
-      "url": "https://chatgpt.wandesk.ai/mcp"
+      "url": "https://mcp.wandesk.ai/mcp"
     }
   }
 }
@@ -46,7 +46,7 @@ claude mcp add --transport http wandesk https://chatgpt.wandesk.ai/mcp
 Add a new remote MCP connector using the URL:
 
 ```text
-https://chatgpt.wandesk.ai/mcp
+https://mcp.wandesk.ai/mcp
 ```
 
 Authenticate via the OAuth 2.1 sign-in flow (`desk.read`, `desk.write`).
@@ -62,7 +62,7 @@ If your MCP host only supports `stdio` transport, run the included zero-dependen
 ```bash
 git clone https://github.com/Sider-ai/wandesk-mcp.git
 cd wandesk-mcp
-node ./bin/wandesk-mcp.mjs --endpoint https://chatgpt.wandesk.ai/mcp
+node ./bin/wandesk-mcp.mjs --endpoint https://mcp.wandesk.ai/mcp
 ```
 
 Or via Docker:
@@ -81,7 +81,7 @@ Example `stdio` client config:
       "command": "node",
       "args": ["/path/to/wandesk-mcp/bin/wandesk-mcp.mjs"],
       "env": {
-        "WANDESK_MCP_URL": "https://chatgpt.wandesk.ai/mcp",
+        "WANDESK_MCP_URL": "https://mcp.wandesk.ai/mcp",
         "WANDESK_MCP_TOKEN": "YOUR_BEARER_TOKEN"
       }
     }
@@ -148,7 +148,7 @@ Wandesk Cloud Desktop is verified and listed on [Glama MCP Directory](https://gl
 - **Web Desktop (China):** https://wandesk.cn
 - **macOS App (Apple Silicon, Notarized):** https://wandesk.ai/download/mac
 - **Windows App (x64, Signed):** https://wandesk.ai/download/win
-- **Privacy Policy:** https://chatgpt.wandesk.ai/privacy
+- **Privacy Policy:** https://mcp.wandesk.ai/privacy
 
 ## License
 

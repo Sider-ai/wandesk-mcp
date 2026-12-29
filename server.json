@@ -8,11 +8,11 @@
     "url": "https://github.com/Sider-ai/wandesk-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://chatgpt.wandesk.ai/mcp"
+      "url": "https://mcp.wandesk.ai/mcp"
     }
   ]
 }

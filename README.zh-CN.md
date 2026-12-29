@@ -17,7 +17,7 @@
 | 区域 | Streamable HTTP 地址 | 元数据发现地址 |
 | --- | --- | --- |
 | **国内节点** | `https://mcp.wandesk.cn/mcp` | `https://mcp.wandesk.cn/.well-known/mcp-server-card.json` |
-| **海外节点** | `https://chatgpt.wandesk.ai/mcp` | `https://chatgpt.wandesk.ai/.well-known/mcp-server-card.json` |
+| **海外节点** | `https://mcp.wandesk.ai/mcp` | `https://mcp.wandesk.ai/.well-known/mcp-server-card.json` |
 
 ---
 

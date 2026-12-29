@@ -3,17 +3,17 @@
  * Lightweight zero-dependency stdio-to-Streamable-HTTP bridge for Wandesk Cloud Desktop MCP.
  *
  * Remote endpoints (native Streamable HTTP, OAuth 2.1):
- *   Global: https://chatgpt.wandesk.ai/mcp
+ *   Global: https://mcp.wandesk.ai/mcp
  *   China:  https://mcp.wandesk.cn/mcp
  *
  * Environment variables:
- *   WANDESK_MCP_URL    Override remote MCP endpoint (default: https://chatgpt.wandesk.ai/mcp)
+ *   WANDESK_MCP_URL    Override remote MCP endpoint (default: https://mcp.wandesk.ai/mcp)
  *   WANDESK_MCP_TOKEN  Optional Bearer token for authenticated sessions
  */
 import readline from "node:readline";
 
-const VERSION = "0.1.0";
-const DEFAULT_ENDPOINT = "https://chatgpt.wandesk.ai/mcp";
+const VERSION = "0.1.1";
+const DEFAULT_ENDPOINT = "https://mcp.wandesk.ai/mcp";
 
 function parseArgs(argv) {
   let endpoint = process.env.WANDESK_MCP_URL || DEFAULT_ENDPOINT;

@@ -1,6 +1,6 @@
 {
   "name": "@sider-ai/wandesk-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official Wandesk Cloud Desktop MCP connector & lightweight stdio-to-Streamable-HTTP bridge for ChatGPT, Claude, Cursor, Windsurf, and ModelScope.",
   "type": "module",
   "bin": {

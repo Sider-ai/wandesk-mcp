@@ -10,10 +10,10 @@ const BIN = path.resolve(__dirname, "../bin/wandesk-mcp.mjs");
 
 test("CLI --version and --help exit cleanly", () => {
   const version = execFileSync(process.execPath, [BIN, "--version"], { encoding: "utf8" }).trim();
-  assert.equal(version, "0.1.0");
+  assert.equal(version, "0.1.1");
 
   const help = execFileSync(process.execPath, [BIN, "--help"], { encoding: "utf8" });
-  assert.match(help, /https:\/\/chatgpt\.wandesk\.ai\/mcp/);
+  assert.match(help, /https:\/\/mcp\.wandesk\.ai\/mcp/);
 });
 
 test("stdio bridge forwards JSON-RPC to Streamable HTTP and preserves Mcp-Session-Id", async () => {
