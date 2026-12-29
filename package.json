@@ -1,0 +1,47 @@
+{
+  "name": "@sider-ai/wandesk-mcp",
+  "version": "0.1.0",
+  "description": "Official Wandesk Cloud Desktop MCP connector & lightweight stdio-to-Streamable-HTTP bridge for ChatGPT, Claude, Cursor, Windsurf, and ModelScope.",
+  "type": "module",
+  "bin": {
+    "wandesk-mcp": "./bin/wandesk-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/wandesk-mcp.mjs",
+    "test": "node --test ./tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wandesk",
+    "cloud-desktop",
+    "office",
+    "word",
+    "excel",
+    "powerpoint",
+    "whiteboard",
+    "sqlite",
+    "streamable-http"
+  ],
+  "author": "Sider Labs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sider-ai/wandesk-mcp.git"
+  },
+  "homepage": "https://wandesk.ai",
+  "bugs": {
+    "url": "https://github.com/Sider-ai/wandesk-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
