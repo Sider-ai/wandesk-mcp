@@ -100,13 +100,18 @@ async function emitSseStream(body) {
 async function main() {
   const { endpoint, token } = parseArgs(process.argv.slice(2));
   let sessionId = "";
+  let queue = Promise.resolve();
+
+  process.stdout.on("error", (err) => {
+    if (err && err.code === "EPIPE") process.exit(0);
+  });
 
   const rl = readline.createInterface({
     input: process.stdin,
     crlfDelay: Infinity,
   });
 
-  rl.on("line", async (rawLine) => {
+  const handleLine = async (rawLine) => {
     const line = rawLine.trim();
     if (!line) return;
 
@@ -169,6 +174,10 @@ async function main() {
     } catch (err) {
       writeJsonRpcError(payload.id, -32001, `Network error: ${err.message}`);
     }
+  };
+
+  rl.on("line", (rawLine) => {
+    queue = queue.then(() => handleLine(rawLine));
   });
 }
 
